@@ -12,9 +12,30 @@ Java와 객체지향 설계부터 Spring 웹 개발, 프레임워크 구현, 팀
 | --- | --- |
 | [Level 1](#level-1--java와-객체지향) | Java, 객체의 책임과 협력, 테스트, 리팩터링, 웹 기초 |
 | [Level 2](#level-2--spring으로-웹-애플리케이션-개발) | Spring, JDBC·JPA, 인증과 인가, 예약 도메인, 외부 API |
-| [Level 3](#level-3--팀-프로젝트) | RingOut 팀 프로젝트 |
+| **[Level 3 · 팀 프로젝트](docs/ringout/README.md)** | **RingOut — 도착해야 꺼지는 알람 · [프로젝트 상세 기록 →](docs/ringout/README.md)** |
 | [Level 4](#level-4--스프링-프레임워크-구현과-시스템-아키텍처-설계) | **만들면서 배우는 프레임워크 · 시스템 아키텍처 설계** |
 | [기타 활동](#기타-활동) | 해커톤, 가설 검증, 글쓰기와 회고 |
+
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <a href="docs/missions/README.md"><img src="docs/assets/navigation/missions.svg" alt="미션" width="72"><br><strong>미션 →</strong></a><br>
+      <sub>Java · Spring · 시스템 설계</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="docs/ringout/README.md"><img src="docs/assets/navigation/team-project.svg" alt="팀 프로젝트" width="72"><br><strong>팀 프로젝트 →</strong></a><br>
+      <sub>RingOut · 주요 기여와 기술적 도전</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="docs/soft-skills/README.md"><img src="docs/assets/navigation/soft-skills.svg" alt="소프트 스킬" width="72"><br><strong>소프트 스킬 →</strong></a><br>
+      <sub>소통 방식과 팀 경험</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="docs/other-activities.md"><img src="docs/assets/navigation/other.svg" alt="그외 활동" width="72"><br><strong>그외 활동 →</strong></a><br>
+      <sub>해커톤 · 가설 검증 · 글쓰기</sub>
+    </td>
+  </tr>
+</table>
 
 ## Level 1 : Java와 객체지향
 
@@ -83,7 +104,11 @@ Java로 게임을 구현하며 객체의 책임과 협력, 테스트하기 쉬�
 | 관리자 기능 | 기록 조회 API·웹페이지와 세션 기반 접근 제어 |
 | 데이터 동기화 | 아웃박스·버전 비교·멱등성을 고려한 공동 설계 |
 
-**[프로젝트 상세 기록 →](docs/ringout/README.md)** · [팀 GitHub](https://github.com/woowacourse-teams/2026-ringout) · [공식 사이트](https://www.ringout.my/)
+<p>
+  <a href="docs/ringout/README.md"><img src="docs/assets/navigation/project-detail.svg" alt="RingOut 프로젝트 상세 기록 읽기" width="320"></a>
+</p>
+
+[팀 GitHub](https://github.com/woowacourse-teams/2026-ringout) · [공식 사이트](https://www.ringout.my/)
 
 ## Level 4 : 스프링 프레임워크 구현과 시스템 아키텍처 설계
 
