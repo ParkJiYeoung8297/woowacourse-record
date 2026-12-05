@@ -1,6 +1,6 @@
 # 🚀 우아한테크코스 기록
 
-우아한테크코스 8기 백엔드 **아티(박지영)**의 학습과 프로젝트 기록입니다.
+우아한테크코스 8기 백엔드 <strong>아티(박지영)</strong>의 학습과 프로젝트 기록입니다.
 
 Java와 객체지향 설계부터 Spring 웹 개발, 프레임워크 구현, 팀 서비스 개발과 운영까지의 과정을 정리합니다. 미션별 구현 과정과 코드 리뷰에서 고민한 내용은 각 저장소와 Pull Request에서 확인할 수 있습니다.
 
@@ -18,20 +18,20 @@ Java와 객체지향 설계부터 Spring 웹 개발, 프레임워크 구현, 팀
 
 <table>
   <tr>
-    <td align="center" width="25%">
-      <a href="docs/missions/README.md"><img src="docs/assets/navigation/missions.svg" alt="미션" width="72"><br><strong>미션 →</strong></a><br>
+    <td align="center" valign="top" width="25%">
+      <a href="docs/missions/README.md"><img src="docs/assets/navigation/missions-original.png" alt="미션" width="88" height="88"><br><strong>미션 →</strong></a><br>
       <sub>Java · Spring · 시스템 설계</sub>
     </td>
-    <td align="center" width="25%">
-      <a href="docs/ringout/README.md"><img src="docs/assets/navigation/team-project.svg" alt="팀 프로젝트" width="72"><br><strong>팀 프로젝트 →</strong></a><br>
+    <td align="center" valign="top" width="25%">
+      <a href="docs/ringout/README.md"><img src="docs/assets/navigation/ringout-rounded.png" alt="팀 프로젝트" width="88" height="88"><br><strong>팀 프로젝트 →</strong></a><br>
       <sub>RingOut · 주요 기여와 기술적 도전</sub>
     </td>
-    <td align="center" width="25%">
-      <a href="docs/soft-skills/README.md"><img src="docs/assets/navigation/soft-skills.svg" alt="소프트 스킬" width="72"><br><strong>소프트 스킬 →</strong></a><br>
+    <td align="center" valign="top" width="25%">
+      <a href="docs/soft-skills/README.md"><img src="docs/assets/navigation/soft-skills-original.png" alt="소프트 스킬" width="88" height="88"><br><strong>소프트 스킬 →</strong></a><br>
       <sub>소통 방식과 팀 경험</sub>
     </td>
-    <td align="center" width="25%">
-      <a href="docs/other-activities.md"><img src="docs/assets/navigation/other.svg" alt="그외 활동" width="72"><br><strong>그외 활동 →</strong></a><br>
+    <td align="center" valign="top" width="25%">
+      <a href="docs/other-activities.md"><img src="docs/assets/navigation/other-original.png" alt="그외 활동" width="88" height="88"><br><strong>그외 활동 →</strong></a><br>
       <sub>해커톤 · 가설 검증 · 글쓰기</sub>
     </td>
   </tr>
@@ -48,6 +48,13 @@ Java로 게임을 구현하며 객체의 책임과 협력, 테스트하기 쉬�
 | 블랙잭 | [java-blackjack](https://github.com/ParkJiYeoung8297/java-blackjack) | [956](https://github.com/woowacourse/java-blackjack/pull/956) · [1113](https://github.com/woowacourse/java-blackjack/pull/1113) |
 | 장기 | [java-janggi](https://github.com/ParkJiYeoung8297/java-janggi) | [235](https://github.com/woowacourse/java-janggi/pull/235) · [333](https://github.com/woowacourse/java-janggi/pull/333) |
 | Today I Learn 페이지 만들기 | [web-today-i-learn](https://github.com/ParkJiYeoung8297/web-today-i-learn) | [102](https://github.com/woowacourse/web-today-i-learn/pull/102) |
+
+
+### Keyword
+
+- Junit5: 자바 8 이상 환경에서 동작하는 테스트 프레임 워크
+- AssertJ: 사람이 읽기 쉽게 메서드 체이닝을 제공하는 검증 보조 라이브러리
+
 
 ### 학습과 고민
 
@@ -91,11 +98,11 @@ Java로 게임을 구현하며 객체의 책임과 협력, 테스트하기 쉬�
 
 ## Level 3 : 팀 프로젝트
 
-<p>
-  <img src="docs/ringout/assets/ringout-logo.png" alt="RingOut 로고" width="88">
-</p>
-
 ### RingOut — 도착해야 꺼지는 알람
+
+<p>
+  <img src="docs/ringout/assets/ringout-logo.png" alt="RingOut 로고" width="200">
+</p>
 
 지정한 목적지에 도착해야 해제되는 알람 서비스입니다. **Level 3·4·5에 걸쳐 진행**했으며, 서버 연결과 관계없이 알람이 동작하는 구조를 바탕으로 개발했습니다.
 
@@ -107,10 +114,10 @@ Java로 게임을 구현하며 객체의 책임과 협력, 테스트하기 쉬�
 | 데이터 동기화 | 아웃박스·버전 비교·멱등성을 고려한 공동 설계 |
 
 <p>
-  <a href="docs/ringout/README.md"><img src="docs/assets/navigation/project-detail.svg" alt="RingOut 프로젝트 상세 기록 읽기" width="320"></a>
+  <a href="docs/ringout/README.md"><img src="docs/assets/navigation/project-detail.svg" alt="프로젝트 상세 기록" width="210" height="48"></a>
+  <a href="https://github.com/woowacourse-teams/2026-ringout"><img src="docs/assets/navigation/team-github.svg" alt="팀 GitHub" width="140" height="48"></a>
+  <a href="https://www.ringout.my/"><img src="docs/assets/navigation/official-site.svg" alt="공식 사이트" width="140" height="48"></a>
 </p>
-
-[팀 GitHub](https://github.com/woowacourse-teams/2026-ringout) · [공식 사이트](https://www.ringout.my/)
 
 ## Level 4 : 스프링 프레임워크 구현과 시스템 아키텍처 설계
 
@@ -120,8 +127,6 @@ Java로 게임을 구현하며 객체의 책임과 협력, 테스트하기 쉬�
 | --- | --- |
 | [만들면서 배우는 프레임워크](#만들면서-배우는-프레임워크) | HTTP 서버·MVC·JDBC·DI의 내부 동작과 추상화 |
 | [시스템 아키텍처 설계](#시스템-아키텍처-설계) | 인프라 구성, 요청 흐름, 가용성·지연 시간·처리 용량 |
-
-RingOut의 개발·운영 과정은 [프로젝트 기록](docs/ringout/README.md)에 정리했습니다.
 
 ### 만들면서 배우는 프레임워크
 

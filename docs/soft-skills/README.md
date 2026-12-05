@@ -1,8 +1,10 @@
 # 소프트 스킬
 
-[전체 과정으로 돌아가기](../../README.md) · [RingOut 프로젝트 기록](../ringout/README.md)
+
+
 
 우아한테크코스 팀 프로젝트에서 시도한 소통 방식과 배운 점을 기록합니다.
+
 
 ### 가볍게 제안하고 가볍게 거절하기
 
@@ -17,4 +19,6 @@
 - **시도**: 2주간 실험한 뒤 유지 여부를 함께 결정하자고 했습니다.
 
 > **피드백** — 팀원들에게 솔직하게 의견을 내기 쉬워졌다는 피드백을 받았습니다.
+
+[woowa-writing: Level3_아티_글쓰기](https://github.com/ParkJiYeoung8297/woowa-writing/blob/main/Level3_%EC%95%84%ED%8B%B0.md)
 
