@@ -13,7 +13,7 @@ Java와 객체지향 설계부터 Spring 웹 개발, 프레임워크 구현, 팀
 | [Level 1](#level-1--java와-객체지향) | Java, 객체의 책임과 협력, 테스트, 리팩터링, 웹 기초 |
 | [Level 2](#level-2--spring으로-웹-애플리케이션-개발) | Spring, JDBC·JPA, 인증과 인가, 예약 도메인, 외부 API |
 | [Level 3](#level-3--팀-프로젝트) | RingOut 팀 프로젝트 |
-| [Level 4](#level-4--프레임워크-구현과-시스템-아키텍처-설계) | **만들면서 배우는 프레임워크 · 시스템 아키텍처 설계** |
+| [Level 4](#level-4--스프링-프레임워크-구현과-시스템-아키텍처-설계) | **만들면서 배우는 프레임워크 · 시스템 아키텍처 설계** |
 | [기타 활동](#기타-활동) | 해커톤, 가설 검증, 글쓰기와 회고 |
 
 ## Level 1 : Java와 객체지향
@@ -70,42 +70,20 @@ Java로 게임을 구현하며 객체의 책임과 협력, 테스트하기 쉬�
 
 ## Level 3 : 팀 프로젝트
 
-### RingOut
+### RingOut — 도착해야 꺼지는 알람
 
-**RingOut은 Level 3·4·5에 걸쳐 진행한 팀 프로젝트입니다.**
+![RingOut 서비스 소개](docs/ringout/assets/ringout-banner.png)
 
-- [팀 저장소](https://github.com/woowacourse-teams/2026-ringout)
-- [백엔드 코드](https://github.com/woowacourse-teams/2026-ringout/tree/main/server)
-- [모바일 클라이언트](https://github.com/woowacourse-teams/2026-ringout/tree/main/client)
-- [직접 작성한 PR 모아보기](https://github.com/woowacourse-teams/2026-ringout/pulls?q=is%3Apr+author%3AParkJiYeoung8297)
+지정한 목적지에 도착해야 해제되는 알람 서비스입니다. **Level 3·4·5에 걸쳐 진행**했으며, 서버 연결과 관계없이 알람이 동작하는 구조를 바탕으로 개발했습니다.
 
-알람과 목적지 도착을 다루는 서비스로, 백엔드와 Android·iOS 클라이언트를 함께 개발한 프로젝트입니다. Level 3에서 시작해 이어온 구현과 운영 과정을 이 섹션에 함께 정리합니다.
+| 주요 기여 | 내용 |
+| --- | --- |
+| 무중단 배포 | 포트 스위칭 기반 블루·그린 배포, 배포 중 가용성 검증 |
+| 개발·운영 환경 통일 | 공통 실행·배포 구성과 환경변수 분리 |
+| 관리자 기능 | 기록 조회 API·웹페이지와 세션 기반 접근 제어 |
+| 데이터 동기화 | 아웃박스·버전 비교·멱등성을 고려한 공동 설계 |
 
-### RingOut 프로젝트 기록
-
-레벨별 작업 시점은 별도로 확정하지 않고, 확인된 개인 PR을 주제별로 모았습니다.
-
-| 주제 | 구현 내용 | 관련 PR |
-| --- | --- | --- |
-| 배포 환경 | Amazon Linux EC2에서 Spring 배포 지원 | [#636](https://github.com/woowacourse-teams/2026-ringout/pull/636) |
-| 배포 자동화 | EC2 초기 설정 자동화와 Nginx 컨테이너화 | [#637](https://github.com/woowacourse-teams/2026-ringout/pull/637) |
-| 배포 안정성 | 무중단 배포 중 Spring 메모리 사용량 제한 | [#638](https://github.com/woowacourse-teams/2026-ringout/pull/638) |
-| 요청 크기 제한 | Nginx의 사진 업로드 용량 제한 | [#640](https://github.com/woowacourse-teams/2026-ringout/pull/640) |
-| 인증 | Redis 기반 JWT 강제 폐기 | [#676](https://github.com/woowacourse-teams/2026-ringout/pull/676) |
-| Redis 배포 | 토큰 폐기용 Redis 배포 구성과 네트워크 이름 고정 | [#677](https://github.com/woowacourse-teams/2026-ringout/pull/677) · [#678](https://github.com/woowacourse-teams/2026-ringout/pull/678) |
-| 관리자 기능 | 개인 알람 기록 조회 API와 화면 | [#632](https://github.com/woowacourse-teams/2026-ringout/pull/632) · [#631](https://github.com/woowacourse-teams/2026-ringout/pull/631) |
-
-#### 관련 글
-
-- [[Ringout] 개발 서버 구축하기](https://velog.io/@wldud8297/Ringout%EA%B0%9C%EB%B0%9C-%EC%84%9C%EB%B2%84-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0)
-- [[Ringout] 안드로이드와 통신하여 소셜 로그인 구현하기](https://velog.io/@wldud8297/Ringout-%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C%EC%99%80-%ED%86%B5%EC%8B%A0%ED%95%98%EC%97%AC-%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
-
-#### 추가로 정리할 기록
-
-- k6 부하 테스트와 헬스체크를 활용한 배포 중 다운타임 측정
-- 알람 요청이 집중되는 상황의 트래픽·응답 시간·동시성 관찰
-- 운영 중 마주친 문제와 개선 전후의 측정 결과
-- 팀 협업 방식과 레벨별 회고
+**[프로젝트 상세 기록 →](docs/ringout/README.md)** · [팀 GitHub](https://github.com/woowacourse-teams/2026-ringout) · [공식 사이트](https://www.ringout.my/)
 
 ## Level 4 : 스프링 프레임워크 구현과 시스템 아키텍처 설계
 
@@ -116,7 +94,7 @@ Java로 게임을 구현하며 객체의 책임과 협력, 테스트하기 쉬�
 | [만들면서 배우는 프레임워크](#만들면서-배우는-프레임워크) | HTTP 서버·MVC·JDBC·DI의 내부 동작과 추상화 |
 | [시스템 아키텍처 설계](#시스템-아키텍처-설계) | 인프라 구성, 요청 흐름, 가용성·지연 시간·처리 용량 |
 
-RingOut의 개발·운영 과정은 [프로젝트 기록](#ringout-프로젝트-기록)에 정리했습니다.
+RingOut의 개발·운영 과정은 [프로젝트 기록](docs/ringout/README.md)에 정리했습니다.
 
 ### 만들면서 배우는 프레임워크
 
