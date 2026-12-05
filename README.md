@@ -91,9 +91,11 @@ Java로 게임을 구현하며 객체의 책임과 협력, 테스트하기 쉬�
 
 ## Level 3 : 팀 프로젝트
 
-### RingOut — 도착해야 꺼지는 알람
+<p>
+  <img src="docs/ringout/assets/ringout-logo.png" alt="RingOut 로고" width="88">
+</p>
 
-![RingOut 서비스 소개](docs/ringout/assets/ringout-banner.png)
+### RingOut — 도착해야 꺼지는 알람
 
 지정한 목적지에 도착해야 해제되는 알람 서비스입니다. **Level 3·4·5에 걸쳐 진행**했으며, 서버 연결과 관계없이 알람이 동작하는 구조를 바탕으로 개발했습니다.
 
